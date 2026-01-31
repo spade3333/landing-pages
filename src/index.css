@@ -1,0 +1,14 @@
+/* src/index.css */
+
+/* Efek hover pada card */
+.product-card:hover {
+  transform: translateY(-10px); /* Mengangkat card saat hover */
+  transition: transform 0.3s ease-in-out; /* Efek transisi yang halus */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Menambahkan bayangan saat hover */
+}
+
+/* Efek hover pada gambar */
+.product-image:hover {
+  transform: scale(1.05); /* Zoom gambar sedikit saat hover */
+  transition: transform 0.3s ease-in-out; /* Efek transisi yang halus */
+}
